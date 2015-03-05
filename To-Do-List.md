@@ -1,5 +1,5 @@
 Texture Atlasing<br>
-Optimizing Mesh Setup
-Optimize rendering loop
-Collision Detection
+Optimizing Mesh Setup<br>
+Optimize rendering loop<br>
+Collision Detection<br>
 Gravity
